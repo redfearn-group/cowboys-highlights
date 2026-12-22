@@ -14,3 +14,7 @@ Every photo in `photos/` comes from Wikimedia Commons and is public domain or Cr
 
 - `index.html`: the whole page, with its styles, data and script.
 - `photos/`: one photo per moment, named by season.
+
+## Fact check
+
+`FACT-CHECK.md` lists every claim on the page, what the source says, and the source link.
