@@ -155,14 +155,18 @@ footer ul{padding-left:18px;margin:8px 0 16px;columns:2 18em}
     <p>Sources</p>
     <ul>
       <li><a href="https://en.wikipedia.org/wiki/History_of_the_Dallas_Cowboys">History of the Dallas Cowboys (Wikipedia)</a></li>
-      <li><a href="https://www.profootballhof.com/teams/dallas-cowboys">Pro Football Hall of Fame: Cowboys team history</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/List_of_Super_Bowl_champions">List of Super Bowl champions (Wikipedia)</a>, plus each game's own article</li>
+      <li><a href="https://www.profootballhof.com/football-history/the-ice-bowl">Pro Football Hall of Fame: the Ice Bowl</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Hail_Mary_(football)">Hail Mary pass (Wikipedia)</a></li>
       <li><a href="https://en.wikipedia.org/wiki/Dallas_Cowboys_Ring_of_Honor">Dallas Cowboys Ring of Honor (Wikipedia)</a></li>
-      <li><a href="https://www.dallascowboys.com/news/top-60">DallasCowboys.com: top 60 moments</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/2025_Dallas_Cowboys_season">2025 Dallas Cowboys season (Wikipedia)</a></li>
+      <li><a href="https://www.cbssports.com/fantasy/football/news/cowboys-dak-prescott-throws-for-4552-yards-in-2025">CBS Sports: Prescott's 2025 passing totals</a></li>
       <li><a href="https://www.dallascowboys.com/news/brian-schottenheimer-dak-prescott-reflect-on-frustrating-2025-season">DallasCowboys.com: 2025 season review</a></li>
       <li><a href="https://www.nfl.com/news/micah-parsons-packers-cowboys-trade">NFL.com: Micah Parsons trade</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/2026_Dallas_Cowboys_season">2026 Dallas Cowboys season (Wikipedia)</a></li>
       <li><a href="https://www.dallascowboys.com/news/game-recap-playoff-hopes-end-with-30-23-loss">DallasCowboys.com: 2026 Rams recap</a></li>
-      <li><a href="https://www.dallascowboys.com/news/woodson-witten-come-up-short-for-hall-of-fame">DallasCowboys.com: 2026 Hall of Fame vote</a></li>
     </ul>
+    <p>Wikipedia's season and player articles were used for the other seasons. The full fact-check, one row per claim, is in the <a href="https://github.com/redfearn-group/cowboys-highlights/blob/main/FACT-CHECK.md">fact-check file</a>.</p>
   </div>
 </footer>
 
@@ -188,7 +192,7 @@ const PH = {
   "1971":{"c": "Roger Staubach in his playing days", "a": "Unknown author", "l": "Public domain", "u": "https://commons.wikimedia.org/wiki/File:Staubach_cowboys_qb.jpg"},
   "1972":{"c": "Roger Staubach in 2007", "a": "Chad McNeeley, U.S. Navy", "l": "Public domain", "u": "https://commons.wikimedia.org/wiki/File:Roger-Staubach-Dec-1-2007-ArmyNavy-Game.jpg"},
   "1975a":{"c": "Roger Staubach in 2018", "a": "The White House", "l": "Public domain", "u": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Presents_Medal_of_Freedom_-_45863432812_(cropped).jpg"},
-  "1975b":{"c": "Tom Landry in 1997", "a": "Big Cowboy Kev", "l": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:Tom_Landry_Jan_1997.jpg"},
+  "1975b":{"c": "Tom Landry", "a": "Big Cowboy Kev", "l": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:Tom_Landry_Jan_1997.jpg"},
   "1977":{"c": "Randy White in 2014", "a": "EricEnfermero", "l": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:Randy_White_signs_autographs_Jan_2014.jpg"},
   "1978":{"c": "Ed \"Too Tall\" Jones and Harvey Martin with President Ford, 1976", "a": "William Fitz-Patrick", "l": "Public domain", "u": "https://commons.wikimedia.org/wiki/File:Ed_%22Too_Tall%22_Jones,_Gerald_R._Ford,_Harvey_Martin.jpg"},
   "1979":{"c": "Staubach's and Lilly's jerseys at the Pro Football Hall of Fame", "a": "Erik Daniel Drost", "l": "CC BY 2.0", "u": "https://commons.wikimedia.org/wiki/File:Staubach_and_Lilly_HOF_jerseys.jpg"},
@@ -211,7 +215,7 @@ const PH = {
   "2022":{"c": "Dak Prescott in 2021", "a": "All-Pro Reels", "l": "CC BY-SA 2.0", "u": "https://commons.wikimedia.org/wiki/File:Dak_Prescott_WAS_@_DAL_2021_(cropped).jpg"},
   "2023":{"c": "CeeDee Lamb in 2023", "a": "Gage Skidmore", "l": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:CeeDee_Lamb_by_Gage_Skidmore_(cropped).jpg"},
   "2025":{"c": "Brian Schottenheimer in 2025", "a": "All-Pro Reels", "l": "CC BY-SA 4.0", "u": "https://commons.wikimedia.org/wiki/File:Brian_Schottenheimer_2025.jpg"},
-  "2026":{"c": "Dak Prescott in 2023", "a": "Gage Skidmore", "l": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:Dak_Prescott_by_Gage_Skidmore.jpg"},
+  "2026":{"c": "Dak Prescott", "a": "Gage Skidmore", "l": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:Dak_Prescott_by_Gage_Skidmore.jpg"},
 };
 
 const ERAS = [
@@ -226,18 +230,18 @@ const EV = [
   ["landry",1960,"The Cowboys are born","The NFL awards Dallas an expansion team on 28 Jan 1960. Owner Clint Murchison Jr. hires Tex Schramm to run it, Tom Landry to coach it and Gil Brandt to scout for it. The first season at the Cotton Bowl ends 0-11-1.","Dallas Cowboys 1960 first season"],
   ["landry",1961,"First win","Dallas beats the Pittsburgh Steelers 27-24 in the 1961 opener on 17 Sep 1961, the first victory in team history.","Cowboys first win 1961 Steelers"],
   ["landry",1966,"First winning season","A 10-3-1 record and the franchise's first NFL Championship Game, a 34-27 loss to the Packers on 1 Jan 1967.","Cowboys Packers 1966 NFL Championship"],
-  ["landry",1967,"The Ice Bowl","At 15 degrees below zero in Green Bay, Bart Starr's sneak with 16 seconds left beats Dallas 21-17 for the NFL title on 31 Dec 1967.","Ice Bowl 1967 Cowboys Packers"],
+  ["landry",1967,"The Ice Bowl","At about 13 degrees below zero in Green Bay, Bart Starr's sneak with 13 seconds left beats Dallas 21-17 for the NFL title on 31 Dec 1967.","Ice Bowl 1967 Cowboys Packers"],
   ["landry",1970,"First Super Bowl","Super Bowl V ends 16-13 on a late Colts field goal. Linebacker Chuck Howley is named MVP, still the only player from a losing team to win it.","Super Bowl V Cowboys Colts highlights",1],
   ["landry",1971,"Champions: Super Bowl VI","Roger Staubach wins MVP as Dallas beats Miami 24-3 in New Orleans. The Dolphins become the first team held without a touchdown in a Super Bowl. Texas Stadium opened that October.","Super Bowl VI Cowboys Dolphins highlights",1],
-  ["landry",1972,"Staubach's first big comeback","Down 28-16 to the 49ers in the playoffs, Staubach comes off the bench and throws two touchdowns in the final minutes to win 30-28 on 23 Dec 1972.","Staubach comeback 1972 49ers playoff"],
-  ["landry",1975,"The Hail Mary","Staubach throws 50 yards to Drew Pearson with 24 seconds left to beat Minnesota 17-14 on 28 Dec 1975, and the term \"Hail Mary\" enters football. That November, Bob Lilly became the first name in the Ring of Honor.","Hail Mary Staubach Pearson 1975 Vikings",1,"1975a"],
+  ["landry",1972,"Staubach's first big comeback","Staubach comes off the bench in a playoff game at San Francisco. Down 28-16 with under two minutes left, he throws two touchdowns to win 30-28 on 23 Dec 1972.","Staubach comeback 1972 49ers playoff"],
+  ["landry",1975,"The Hail Mary","Staubach throws 50 yards to Drew Pearson with 24 seconds left to beat Minnesota 17-14 on 28 Dec 1975, and the game makes \"Hail Mary\" a football term. That November, Bob Lilly became the first name in the Ring of Honor.","Hail Mary Staubach Pearson 1975 Vikings",1,"1975a"],
   ["landry",1975,"Super Bowl X","Dallas reaches the Super Bowl as a wild card and falls 21-17 to Pittsburgh on 18 Jan 1976.","Super Bowl X Cowboys Steelers",1,"1975b"],
   ["landry",1977,"Champions: Super Bowl XII","Rookie Tony Dorsett joins the Doomsday Defense in a 12-2 season. Dallas beats Denver 27-10 in the first indoor Super Bowl; Randy White and Harvey Martin share MVP.","Super Bowl XII Cowboys Broncos highlights",1],
   ["landry",1978,"America's Team","NFL Films titles the season highlight film \"America's Team\" and the name sticks. Super Bowl XIII is a 35-31 shootout loss to Pittsburgh on 21 Jan 1979.","Super Bowl XIII Cowboys Steelers highlights",1],
   ["landry",1979,"Staubach's last comeback","Staubach rallies Dallas from 34-21 down to beat Washington 35-34 and win the division on 16 Dec 1979. He retires that spring.","Cowboys Redskins 1979 Staubach comeback"],
   ["landry",1981,"The Catch","Joe Montana's late touchdown to Dwight Clark gives San Francisco a 28-27 win in the NFC Championship on 10 Jan 1982.","The Catch 1982 Cowboys 49ers NFC Championship"],
   ["landry",1982,"Dorsett goes 99","With only 10 Cowboys on the field, Tony Dorsett runs 99 yards for a touchdown at Minnesota on 3 Jan 1983, an NFL record that can be tied but never broken.","Tony Dorsett 99 yard run"],
-  ["landry",1988,"Landry's last season","Rookie Michael Irvin arrives in a 3-13 year. Landry finishes with 270 wins, 20 straight winning seasons and two Super Bowl titles.","Tom Landry career tribute"],
+  ["landry",1988,"Landry's last season","Rookie Michael Irvin arrives in a 3-13 year. Landry finishes with 270 wins counting playoffs, 20 straight winning seasons and two Super Bowl titles.","Tom Landry career tribute"],
 
   ["dynasty",1989,"Jerry Jones buys the team","On 25 Feb 1989 Jones buys the Cowboys, replaces Landry with Jimmy Johnson and drafts Troy Aikman first overall. The October trade of Herschel Walker to Minnesota brings the picks that build a dynasty.","Herschel Walker trade Jimmy Johnson 1989"],
   ["dynasty",1990,"Emmitt Smith arrives","Dallas trades up to take Emmitt Smith 17th overall. He is Offensive Rookie of the Year, and the Triplets (Aikman, Smith, Irvin) are complete.","Emmitt Smith rookie 1990 highlights"],
@@ -256,7 +260,7 @@ const EV = [
   ["dak",2021,"Parsons wins Defensive Rookie of the Year","Micah Parsons posts 13 sacks as Dallas wins the NFC East at 12-5.","Micah Parsons 2021 rookie highlights"],
   ["dak",2022,"Road playoff win in Tampa","Prescott throws four touchdowns in a 31-14 wild-card win over Tom Brady's Buccaneers on 16 Jan 2023.","Cowboys Buccaneers wild card 2023 highlights"],
   ["dak",2023,"Third straight 12-5 season","Dallas wins the NFC East and goes 8-0 at home. CeeDee Lamb sets the team record with 135 catches and Prescott leads the NFL with 36 touchdown passes. DeMarcus Ware and Jimmy Johnson join the Ring of Honor.","CeeDee Lamb 2023 highlights"],
-  ["dak",2025,"Schottenheimer's first season","Brian Schottenheimer replaces Mike McCarthy. Parsons is traded to Green Bay on 28 Aug 2025 for Kenny Clark and two first-round picks. Prescott throws for 4,175 yards and 28 touchdowns, but the team finishes 7-9-1.","Cowboys 2025 season highlights"],
+  ["dak",2025,"Schottenheimer's first season","Brian Schottenheimer replaces Mike McCarthy. Parsons is traded to Green Bay on 28 Aug 2025 for Kenny Clark and two first-round picks. Prescott throws for 4,552 yards and 30 touchdowns, but the team finishes 7-9-1.","Cowboys 2025 season highlights"],
   ["dak",2026,"The 2026 season","A 30-23 loss to the Rams on 20 Dec 2026 drops Dallas to 5-9 and ends its playoff hopes. Three games remain, starting with Jacksonville at home on 27 Dec 2026.","Cowboys 2026 highlights"]
 ];
 
